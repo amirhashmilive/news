@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amir Hashmi — Video Reporter | News Portfolio</title>
+  <meta name="description" content="Portfolio of Amir Hashmi, Video Reporter and News Journalist covering Dhamtari, Chhattisgarh. Watch featured news reports, investigations, and ground coverage.">
+  <meta name="author" content="Amir Hashmi">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Amir Hashmi — Video Reporter">
+  <meta property="og:description" content="Video Reporter and News Journalist covering Dhamtari, Chhattisgarh. Watch featured news reports and ground coverage.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amirhashmilive.github.io/news/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+       ═══════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand">
+        <div class="nav-brand-icon">▶</div>
+        <div class="nav-brand-text">Amir <span>Hashmi</span></div>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#featured">Featured</a>
+        <a href="#archive">Archive</a>
+        <a href="#footer">Contact</a>
+      </div>
+
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="nav-mobile" id="nav-mobile">
+    <a href="#featured">Featured Reports</a>
+    <a href="#archive">Archive</a>
+    <a href="#footer">Contact</a>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="" alt="Featured Story Background" id="hero-bg-img">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        Video Reporter
+      </div>
+
+      <h1 class="hero-name">
+        Amir <span class="highlight">Hashmi</span>
+      </h1>
+
+      <p class="hero-title">
+        Video Reporter <span>•</span> News Journalist <span>•</span> Dhamtari, Chhattisgarh
+      </p>
+
+      <div class="hero-featured">
+        <div class="hero-featured-label">▶ Now Featuring</div>
+        <h2 class="hero-featured-title">Loading...</h2>
+        <div class="hero-featured-meta">
+          <span class="hero-featured-date"></span>
+          <span class="hero-featured-location location"></span>
+        </div>
+        <div class="hero-actions">
+          <button class="btn-primary hero-watch-btn" id="hero-watch-btn">
+            ▶ Watch Report
+          </button>
+          <a href="#featured" class="btn-secondary">
+            Browse All Stories ↓
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       STATS BAR
+       ═══════════════════════════════════════════ -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stat-item">
+        <div class="stat-number" data-target="24" data-suffix="+">0+</div>
+        <div class="stat-label">News Reports</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="7" data-suffix="+">0+</div>
+        <div class="stat-label">Months of Coverage</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="3" data-suffix="">0</div>
+        <div class="stat-label">News Segments</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number"><span class="accent">Dhamtari</span></div>
+        <div class="stat-label">Bureau</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FEATURED STORIES
+       ═══════════════════════════════════════════ -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Highlights</div>
+        <h2 class="section-title">Featured Reports</h2>
+        <p class="section-subtitle">Key stories covering development, law enforcement, governance, and community events across Dhamtari district.</p>
+      </div>
+
+      <div class="featured-grid reveal-stagger" id="featured-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CHRONOLOGICAL ARCHIVE
+       ═══════════════════════════════════════════ -->
+  <section class="archive" id="archive">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Complete Coverage</div>
+        <h2 class="section-title">All Reports</h2>
+        <p class="section-subtitle">Chronological archive of all video reports. Click any story to watch, or open directly on YouTube.</p>
+      </div>
+
+      <div id="archive-list">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       VIDEO MODAL
+       ═══════════════════════════════════════════ -->
+  <div class="modal-overlay" id="video-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-title"></h3>
+        <button class="modal-close" id="modal-close" aria-label="Close video player">✕</button>
+      </div>
+      <div class="modal-video">
+        <iframe id="modal-iframe" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+      <div class="modal-meta" id="modal-meta"></div>
+      <div class="modal-segment-links" id="modal-segments"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-brand">Amir <span>Hashmi</span></div>
+      <p class="footer-tagline">Video Reporter • News Journalist • Dhamtari, Chhattisgarh</p>
+
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#archive">Archive</a>
+      </div>
+
+      <p class="footer-copyright">© 2025 Amir Hashmi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
