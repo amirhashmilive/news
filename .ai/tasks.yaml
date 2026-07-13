@@ -1,0 +1,25 @@
+# AI Operating System — Tasks
+# Current work state — the only file that changes frequently
+
+status: idle
+last_updated: 2025-07-13
+
+completed:
+  - Build portfolio website (HTML + CSS + JS)
+  - Deploy to GitHub Pages
+  - Fix hero thumbnail fallback
+  - Create AI-first repository architecture (.agent/ + .ai/)
+
+current: null
+
+next:
+  - Add profile photo to hero section
+  - Add contact/social links to footer
+  - Write short bio paragraph for hero
+
+backlog:
+  - Archive search/filter by keyword, location, or segment type
+  - Category filter tabs (KZS | Feature | Pradeshik | All)
+  - 404 page
+  - OG image for social sharing
+  - Print stylesheet

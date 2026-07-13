@@ -1,0 +1,27 @@
+# AI Operating System — System Configuration
+# Compact, structured representation for minimal token usage
+
+project:
+  name: "Amir Hashmi Portfolio"
+  type: static-website
+  url: https://amirhashmilive.github.io/news/
+  repo: github.com/amirhashmilive/news
+
+stack:
+  structure: HTML5
+  styling: Vanilla CSS (custom properties)
+  logic: Vanilla JS (ES6+)
+  fonts: Google Fonts (Inter, Outfit)
+  hosting: GitHub Pages
+  video: YouTube (embed + thumbnail API)
+  frameworks: none
+  build_tools: none
+  package_manager: none
+
+constraints:
+  - All paths must be relative (site runs under /news/ subdirectory)
+  - Zero runtime dependencies
+  - No build step — push to deploy
+  - No server-side logic
+  - No user input or authentication
+  - Hindi content preserved as-is, never translated

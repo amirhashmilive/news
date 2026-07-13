@@ -1,0 +1,38 @@
+# AI Operating System — Architecture
+# File map and data schema in compact form
+
+files:
+  index.html:
+    role: Single-page HTML shell
+    sections: [navbar, hero, stats, featured, archive, video-modal, footer]
+  css/style.css:
+    role: Design system + responsive styles
+    structure: [custom-properties, reset, navbar, hero, stats, cards, archive, modal, footer, animations, responsive]
+  js/main.js:
+    role: Data array + rendering + interactions
+    exports: [VIDEOS, FEATURED_IDS, HERO_ID]
+    functions: [renderHero, renderFeaturedGrid, renderArchive, openModal, getYouTubeId, formatDate]
+  assets/favicon.svg:
+    role: SVG favicon (crimson play button)
+
+data_schema:
+  video:
+    id: Number (sequential)
+    date: "YYYY-MM-DD"
+    title: String (Hindi or English)
+    location: String (English city name)
+    outstation: Boolean
+    segments:
+      kzs: {url: String, timecode: String} | null
+      feature: {url: String, timecode: String} | null
+      pradeshik: {url: String, timecode: String} | null
+
+youtube:
+  thumbnail: "https://img.youtube.com/vi/{ID}/hqdefault.jpg"
+  thumbnail_hires: "https://img.youtube.com/vi/{ID}/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/{ID}?autoplay=1&rel=0"
+  url_patterns:
+    - "youtube.com/watch?v={ID}"
+    - "youtu.be/{ID}"
+    - "youtube.com/live/{ID}"
+    - "youtube.com/embed/{ID}"

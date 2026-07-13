@@ -1,0 +1,37 @@
+# AI Operating System — Workflow
+# Step-by-step checklists in compact YAML
+
+standard_feature:
+  - Read AGENTS.md
+  - Read .agent/current-task.md
+  - Read .agent/architecture.md (if touching structure)
+  - Read .agent/coding-rules.md (if writing code)
+  - Implement change
+  - Run testing checklist
+  - Commit (see git rules)
+  - Push to deploy
+  - Update current-task.md
+
+add_video:
+  - Get: title, date, location, YouTube URLs, timecodes
+  - Append to VIDEOS array in js/main.js
+  - Set next sequential id
+  - Set date as YYYY-MM-DD
+  - Fill segments (null for unused)
+  - Optional: add id to FEATURED_IDS
+  - Test: thumbnail loads, modal plays correct video
+  - Commit and push
+
+change_design:
+  - Read .agent/ui-rules.md
+  - Use existing CSS custom properties
+  - If new token needed: add to :root first
+  - Test at 375px, 768px, 1024px
+  - Check prefers-reduced-motion
+  - Commit and push
+
+deploy:
+  - git add -A
+  - git commit -m "Type: description"
+  - git push origin main
+  - Wait 1-2 minutes for GitHub Pages rebuild

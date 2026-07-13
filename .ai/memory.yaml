@@ -1,0 +1,43 @@
+# AI Operating System — Memory
+# Persistent facts that survive across conversations
+
+decisions:
+  - key: hero-fallback
+    date: 2025-07-13
+    choice: "onload naturalWidth check + hqdefault fallback"
+    reason: "YouTube returns gray 120x90 placeholder, not 404, for missing maxresdefault"
+
+  - key: data-driven
+    date: 2025-07-13
+    choice: "JS array + dynamic rendering"
+    reason: "Adding a story = 1 object edit, not 20 lines of HTML"
+
+  - key: single-page
+    date: 2025-07-13
+    choice: "One page with sections"
+    reason: "24 items manageable; revisit if >50"
+
+  - key: no-build
+    date: 2025-07-13
+    choice: "Pure static, no bundler"
+    reason: "GitHub Pages push-to-deploy simplicity"
+
+  - key: relative-paths
+    date: 2025-07-13
+    choice: "All paths relative"
+    reason: "Site runs at /news/ subdirectory"
+
+pitfalls:
+  - "maxresdefault.jpg is not always available — always fallback"
+  - "PowerShell uses ; not && to chain commands"
+  - "YouTube URL formats vary — handle all 4 patterns"
+  - "GitHub Pages deploy takes 1-2 minutes after push"
+  - "Hindi text must stay UTF-8, never escape Devanagari"
+
+patterns:
+  youtube_id_extract: "Regex array matching 4 URL formats → 11-char ID"
+  scroll_reveal: "IntersectionObserver + .reveal/.visible CSS classes"
+  glass_card: "rgba bg + border + backdrop-filter blur"
+  smart_navbar: "scroll-direction detection, hide down / show up"
+
+libraries: none

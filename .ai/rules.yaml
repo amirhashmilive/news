@@ -1,0 +1,46 @@
+# AI Operating System — Rules
+# All coding and design rules in compact YAML
+
+css:
+  tokens_in_root: true
+  naming: component-element-modifier
+  breakpoints: [480px, 640px, 768px, 1024px, 1280px]
+  approach: mobile-first
+  never_hardcode: [colors, spacing, fonts, transitions]
+
+js:
+  style: ES6+
+  data_location: VIDEOS array in main.js
+  prefer: pure functions
+  dom_queries: getElementById (singletons), querySelectorAll (collections)
+  lazy_load: all below-fold images
+  scroll_observer: IntersectionObserver (not scroll events)
+
+html:
+  semantic: true
+  single_h1: true
+  ids_required: all interactive elements
+  alt_text: use video title
+
+paths:
+  must_be: relative
+  reason: site deploys to /news/ subdirectory
+
+performance:
+  external_libs: 0
+  fonts: [Inter, Outfit]
+  font_display: swap
+  images: YouTube CDN only (no local)
+  lazy_load: true
+
+accessibility:
+  keyboard_nav: required
+  modal_escape: required
+  contrast_ratio: "4.5:1 minimum"
+  reduced_motion: disable all animations
+
+git:
+  branch: main
+  message_format: "Type: imperative description"
+  types: [Add, Fix, Update, Style, Refactor, Docs, Chore]
+  never: [force-push, commit secrets]

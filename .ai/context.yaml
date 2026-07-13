@@ -1,0 +1,37 @@
+# AI Operating System — Context
+# Quick-reference for the AI agent — read this instead of repeating in prompts
+
+identity:
+  name: Amir Hashmi
+  title: Video Reporter / News Journalist
+  base: Dhamtari, Chhattisgarh
+  coverage: District news (Dhamtari), occasionally outstation
+
+content:
+  total_videos: 24
+  date_range: March 2025 — July 2025
+  primary_language: Hindi (Devanagari)
+  ui_language: English
+  segments:
+    - name: Khabre Zilo Se (KZS)
+      color: red (#e63946)
+      description: District-level headline news
+    - name: Feature News
+      color: amber (#f4a261)
+      description: In-depth feature stories
+    - name: Pradeshik News
+      color: blue (#4895ef)
+      description: State-level news bulletin
+
+design:
+  theme: dark cinematic
+  bg: "#0a0a0f (blue-tinted dark)"
+  accents: [crimson red, amber, royal blue, teal green]
+  typography: [Outfit (headings), Inter (body)]
+  effects: [glassmorphism, scroll-reveal, hover-lift, animated counters]
+
+deploy:
+  platform: GitHub Pages
+  url: https://amirhashmilive.github.io/news/
+  branch: main
+  method: push to deploy (no CI/CD)
