@@ -392,6 +392,12 @@ function renderHero() {
   if (heroBgImg && videoId) {
     heroBgImg.src = getMaxResThumbnailUrl(videoId);
     heroBgImg.onerror = function() { this.src = getThumbnailUrl(videoId); };
+    heroBgImg.onload = function() {
+      // YouTube returns a 120x90 gray image for missing maxresdefault instead of 404
+      if (this.naturalWidth <= 120 && this.src.includes('maxresdefault')) {
+        this.src = getThumbnailUrl(videoId);
+      }
+    };
     heroBgImg.alt = video.title;
   }
 
